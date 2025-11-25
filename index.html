@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <br><br>
+    <br>
+    <br>
+
+    <title>Käibemaksucalc</title>
+    <script>
+        function arvutus(){
+            let hind = document.getElementById("hind").value;
+            let kmaksp = document.getElementById("max").value / 100;
+            let kmaksuurus = hind * kmaksp;
+            let tootehind = parseInt(hind) + parseInt(kmaksuurus);
+            document.getElementById("kmakssuurus").innerHTML = kmaksuurus;
+            document.getElementById("tootehind").innerHTML = tootehind
+        }
+    
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <label for="hind">Hind</label>
+    <input type="number" name="" id="hind">
+
+    <label for="max">Käibemaksuprotsent</label>
+<select  id="max">
+    <option value="20">20</option>
+    <option value="22">22</option>
+    <option value="24">24</option>
+    <option value="26">26</option>
+    <option value="28">28</option>
+    
+</select>
+
+    <input type="button" value="Arvuta" onclick="arvutus()">
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+
+
+    
+    <p id="kmakssuurus"></p>
+    <p id="tootehind"></p>
+
+</body>
+</html>
